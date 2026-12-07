@@ -1,0 +1,20 @@
+{
+  "name": "pystac_ext_timestamps",
+  "package": "pystac-ext-timestamps",
+  "version": "1.0.0",
+  "title": "مكتبة pystac_ext_timestamps — مكتبة pystac للغة APL للغة APL",
+  "description": "مكتبة pystac للغة APL. كلمات عربية للغة APL تلف حزمة pystac.",
+  "entry": "pystac_ext_timestamps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pystac-ext-timestamps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pystac_ext_timestamps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pystac_ext_timestamps"
+}
